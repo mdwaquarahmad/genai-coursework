@@ -1,0 +1,7 @@
+# Ruff config for the coursework repo.
+# Python modules (.py) are linted strictly; notebooks are exploratory,
+# so a few rules that clash with teaching scaffolds are relaxed for them.
+line-length = 110
+
+[lint.per-file-ignores]
+"*.ipynb" = ["E402", "F401", "F841", "E501"]
