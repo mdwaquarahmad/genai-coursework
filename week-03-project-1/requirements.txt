@@ -1,0 +1,5 @@
+streamlit
+openai
+anthropic
+pydantic
+python-dotenv
