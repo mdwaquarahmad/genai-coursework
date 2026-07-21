@@ -1,12 +1,12 @@
 from dotenv import load_dotenv
-load_dotenv()
-
 from dataclasses import dataclass
 import time
 from openai import OpenAI
 from anthropic import Anthropic
 from typing import Iterator
 import os
+
+load_dotenv()   
 
 @dataclass
 class ChatResult:
